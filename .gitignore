@@ -1,0 +1,28 @@
+# Maven target directory
+target/
+
+# IntelliJ IDEA project files
+*.iml
+.idea/
+out/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java
+*.class
+
+# Package archives
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
